@@ -1,9 +1,3 @@
-*Last updated: December 10, 2026*
-
-**Title:** Self-Hosted Slack Alternative: On-Premise Team Chat Guide
-
-**Description:** Explore self-hosted Slack alternatives, compare deployment options, hardware requirements, authentication, security, and workspace migration.
-
 # Slack alternative you host yourself: on-premise team chat guide
 
 A self-hosted Slack alternative keeps channels, threads and files on your own server, so the workspace never leaves your infrastructure.
